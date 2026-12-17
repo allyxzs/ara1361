@@ -1,0 +1,91 @@
+[
+  {
+    "dish": "Pão de queijo",
+    "place": "Belo Horizonte market",
+    "theme": "mining-era cheese stores",
+    "minutes": 45,
+    "distanceKm": 2.5,
+    "seasonMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "story": "Cassava starch met cured cheese when wheat was scarce."
+  },
+  {
+    "dish": "Moqueca capixaba",
+    "place": "Vitória clay-pot kitchens",
+    "theme": "fishing families",
+    "minutes": 90,
+    "distanceKm": 18,
+    "seasonMonths": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "story": "The black clay pot carries the sea to the table without dendê."
+  },
+  {
+    "dish": "Acarajé",
+    "place": "Salvador street corner",
+    "theme": "Afro-Brazilian ritual food",
+    "minutes": 40,
+    "distanceKm": 6,
+    "seasonMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "story": "Baianas fry black-eyed pea cakes in dendê as offering and livelihood."
+  },
+  {
+    "dish": "Tacacá",
+    "place": "Belém dockside stalls",
+    "theme": "Amazonian river trade",
+    "minutes": 35,
+    "distanceKm": 4.2,
+    "seasonMonths": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "story": "Tucupi and jambu numb the tongue the way the river numbs the map."
+  },
+  {
+    "dish": "Barreado",
+    "place": "Morretes old town",
+    "theme": "slow clay-pot cooking",
+    "minutes": 120,
+    "distanceKm": 70,
+    "seasonMonths": [
+      5,
+      6,
+      7,
+      8,
+      12
+    ],
+    "story": "Beef sealed with cassava paste cooks for hours, carnival-slow."
+  }
+]
